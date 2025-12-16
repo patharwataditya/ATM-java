@@ -1,0 +1,17 @@
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/ui/UiUtils.java
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/ui/HistoryView.java
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/model/LoginResponse.java
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/ui/TransferView.java
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/ui/DepositView.java
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/ui/BalanceView.java
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/net/ApiClient.java
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/model/AccountDto.java
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/net/ApiException.java
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/AppState.java
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/ui/MainMenuView.java
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/ViewRouter.java
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/model/TransactionDto.java
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/ui/WithdrawView.java
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/AtmClientApplication.java
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/ui/LoginView.java
+/home/aditya/Desktop/ATM project/atm-client/src/main/java/com/example/atmclient/model/UserDto.java
